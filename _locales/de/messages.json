@@ -1,0 +1,69 @@
+{
+  "extName": {
+    "message": "Epic Free Games Claimer"
+  },
+  "extDescription": {
+    "message": "Holt kostenlose Spiele aus dem Epic Games Store (inkl. der täglichen Feiertags-Geschenke) automatisch in deine Bibliothek."
+  },
+  "autoClaim": {
+    "message": "Gratisspiele automatisch abholen"
+  },
+  "notifications": {
+    "message": "Benachrichtigungen"
+  },
+  "freeNow": {
+    "message": "Jetzt kostenlos"
+  },
+  "upcoming": {
+    "message": "Demnächst"
+  },
+  "checkNow": {
+    "message": "Jetzt prüfen"
+  },
+  "noGames": {
+    "message": "Aktuell nichts."
+  },
+  "mysteryGame": {
+    "message": "Mystery-Spiel (wird bald enthüllt)"
+  },
+  "until": {
+    "message": "Kostenlos bis $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "startsAt": {
+    "message": "Beginnt: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "claimed": {
+    "message": "In deiner Bibliothek"
+  },
+  "loadError": {
+    "message": "Die Liste konnte nicht geladen werden."
+  },
+  "notifFreeNow": {
+    "message": "Jetzt kostenlos bei Epic"
+  },
+  "notifUpcoming": {
+    "message": "Bald bei Epic"
+  },
+  "notifClaimed": {
+    "message": "Zu deiner Bibliothek hinzugefügt"
+  },
+  "notifFailed": {
+    "message": "Automatisches Abholen fehlgeschlagen"
+  },
+  "notifLoginTitle": {
+    "message": "Bei Epic Games anmelden"
+  },
+  "notifLoginMsg": {
+    "message": "Melde dich in diesem Browser bei store.epicgames.com an, damit Spiele automatisch abgeholt werden können."
+  }
+}

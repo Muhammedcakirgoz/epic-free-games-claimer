@@ -1,0 +1,21 @@
+{
+  "extName": { "message": "Epic Free Games Claimer" },
+  "extDescription": { "message": "Automatically claims Epic Games Store free games (including the holiday daily giveaways) into your library." },
+  "autoClaim": { "message": "Auto-claim free games" },
+  "notifications": { "message": "Notifications" },
+  "freeNow": { "message": "Free now" },
+  "upcoming": { "message": "Coming soon" },
+  "checkNow": { "message": "Check now" },
+  "noGames": { "message": "Nothing here right now." },
+  "mysteryGame": { "message": "Mystery game (revealed soon)" },
+  "until": { "message": "Free until $1", "placeholders": { "1": { "content": "$1" } } },
+  "startsAt": { "message": "Starts $1", "placeholders": { "1": { "content": "$1" } } },
+  "claimed": { "message": "In your library" },
+  "loadError": { "message": "Could not load the free games list." },
+  "notifFreeNow": { "message": "Free on Epic right now" },
+  "notifUpcoming": { "message": "Coming soon on Epic" },
+  "notifClaimed": { "message": "Added to your library" },
+  "notifFailed": { "message": "Could not claim automatically" },
+  "notifLoginTitle": { "message": "Sign in to Epic Games" },
+  "notifLoginMsg": { "message": "Sign in at store.epicgames.com in this browser so games can be claimed automatically." }
+}

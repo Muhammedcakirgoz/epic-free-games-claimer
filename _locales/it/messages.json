@@ -1,0 +1,69 @@
+{
+  "extName": {
+    "message": "Epic Free Games Claimer"
+  },
+  "extDescription": {
+    "message": "Riscatta automaticamente i giochi gratuiti dell’Epic Games Store (inclusi i regali giornalieri delle feste) nella tua libreria."
+  },
+  "autoClaim": {
+    "message": "Riscatta automaticamente i giochi gratuiti"
+  },
+  "notifications": {
+    "message": "Notifiche"
+  },
+  "freeNow": {
+    "message": "Gratis ora"
+  },
+  "upcoming": {
+    "message": "Prossimamente"
+  },
+  "checkNow": {
+    "message": "Controlla ora"
+  },
+  "noGames": {
+    "message": "Niente per ora."
+  },
+  "mysteryGame": {
+    "message": "Gioco misterioso (verrà svelato presto)"
+  },
+  "until": {
+    "message": "Gratis fino al $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "startsAt": {
+    "message": "Inizia: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "claimed": {
+    "message": "Nella tua libreria"
+  },
+  "loadError": {
+    "message": "Impossibile caricare l’elenco dei giochi gratuiti."
+  },
+  "notifFreeNow": {
+    "message": "Gratis ora su Epic"
+  },
+  "notifUpcoming": {
+    "message": "Presto su Epic"
+  },
+  "notifClaimed": {
+    "message": "Aggiunto alla tua libreria"
+  },
+  "notifFailed": {
+    "message": "Impossibile riscattare automaticamente"
+  },
+  "notifLoginTitle": {
+    "message": "Accedi a Epic Games"
+  },
+  "notifLoginMsg": {
+    "message": "Accedi a store.epicgames.com in questo browser per riscattare i giochi automaticamente."
+  }
+}

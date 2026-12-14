@@ -1,0 +1,69 @@
+{
+  "extName": {
+    "message": "Epic Free Games Claimer"
+  },
+  "extDescription": {
+    "message": "Автоматически добавляет бесплатные игры Epic Games Store (включая ежедневные новогодние раздачи) в вашу библиотеку."
+  },
+  "autoClaim": {
+    "message": "Забирать бесплатные игры автоматически"
+  },
+  "notifications": {
+    "message": "Уведомления"
+  },
+  "freeNow": {
+    "message": "Бесплатно сейчас"
+  },
+  "upcoming": {
+    "message": "Скоро"
+  },
+  "checkNow": {
+    "message": "Проверить сейчас"
+  },
+  "noGames": {
+    "message": "Пока ничего нет."
+  },
+  "mysteryGame": {
+    "message": "Загадочная игра (скоро откроется)"
+  },
+  "until": {
+    "message": "Бесплатно до $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "startsAt": {
+    "message": "Начало: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "claimed": {
+    "message": "В вашей библиотеке"
+  },
+  "loadError": {
+    "message": "Не удалось загрузить список бесплатных игр."
+  },
+  "notifFreeNow": {
+    "message": "Сейчас бесплатно в Epic"
+  },
+  "notifUpcoming": {
+    "message": "Скоро в Epic"
+  },
+  "notifClaimed": {
+    "message": "Добавлено в вашу библиотеку"
+  },
+  "notifFailed": {
+    "message": "Не удалось забрать автоматически"
+  },
+  "notifLoginTitle": {
+    "message": "Войдите в Epic Games"
+  },
+  "notifLoginMsg": {
+    "message": "Войдите на store.epicgames.com в этом браузере, чтобы игры добавлялись автоматически."
+  }
+}

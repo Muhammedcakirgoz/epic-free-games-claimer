@@ -1,0 +1,21 @@
+{
+  "extName": { "message": "Epic Free Games Claimer" },
+  "extDescription": { "message": "Epic Games Store'un ücretsiz oyunlarını (yılbaşı günlük oyunları dahil) otomatik olarak kütüphanene ekler." },
+  "autoClaim": { "message": "Ücretsiz oyunları otomatik al" },
+  "notifications": { "message": "Bildirimler" },
+  "freeNow": { "message": "Şu an ücretsiz" },
+  "upcoming": { "message": "Yakında" },
+  "checkNow": { "message": "Şimdi kontrol et" },
+  "noGames": { "message": "Şu an burada bir şey yok." },
+  "mysteryGame": { "message": "Gizemli oyun (yakında açıklanacak)" },
+  "until": { "message": "$1 tarihine kadar ücretsiz", "placeholders": { "1": { "content": "$1" } } },
+  "startsAt": { "message": "Başlangıç: $1", "placeholders": { "1": { "content": "$1" } } },
+  "claimed": { "message": "Kütüphanende" },
+  "loadError": { "message": "Ücretsiz oyun listesi yüklenemedi." },
+  "notifFreeNow": { "message": "Epic'te şu an ücretsiz" },
+  "notifUpcoming": { "message": "Epic'te yakında ücretsiz" },
+  "notifClaimed": { "message": "Kütüphanene eklendi" },
+  "notifFailed": { "message": "Otomatik alınamadı" },
+  "notifLoginTitle": { "message": "Epic Games'e giriş yap" },
+  "notifLoginMsg": { "message": "Oyunların otomatik alınabilmesi için bu tarayıcıda store.epicgames.com'a giriş yap." }
+}

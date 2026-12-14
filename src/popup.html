@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1 data-i18n="extName"></h1>
+    <button id="refresh" data-i18n-title="checkNow" title="">&#x21bb;</button>
+  </header>
+  <section class="toggles">
+    <label><input type="checkbox" id="autoClaim"> <span data-i18n="autoClaim"></span></label>
+    <label><input type="checkbox" id="notify"> <span data-i18n="notifications"></span></label>
+  </section>
+  <p id="status"></p>
+  <h2 data-i18n="freeNow"></h2>
+  <ul id="current"></ul>
+  <h2 data-i18n="upcoming"></h2>
+  <ul id="upcoming"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>
